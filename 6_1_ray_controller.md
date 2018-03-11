@@ -129,6 +129,12 @@ ray-mmd用のコントローラー(`ray_controller.pmx`)は大きく分けて、
         TestModeを有効にした時に、中央のサークル位置で確認できます。  
         また、MeasureModeで調整後、`ray.x`の位置でさらに調整することが可能です。
 
+        * MeasureModeの値で以下のような動作になります。  
+            0.00～0.24  : Test circle  
+            0.25～0.49  : Test circle + Bone from ray.x  
+            0.50～0.98  : FocalDistance Only  
+            0.99～1.00  : FocalDistance + Bone from ray.x  
+
         | MeasureMode 0 | MeasureMode調整 | MeasureMode調整 + ray.x位置調整 |
         | :- | :- | :- |
         | [![6_3_MeasureMode_0](images/6_3_MeasureMode_0.png)](images/6_3_MeasureMode_0.png) | [![6_3_MeasureMode_1](images/6_3_MeasureMode_1.png)](images/6_3_MeasureMode_1.png) | [![6_3_MeasureMode_2](images/6_3_MeasureMode_2.png)](images/6_3_MeasureMode_2.png) |
