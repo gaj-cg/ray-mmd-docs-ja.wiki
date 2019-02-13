@@ -30,7 +30,7 @@ ray-mmd用のコントローラー(`ray_controller.pmx`)は大きく分けて、
         Lightingフォルダから追加したライトの明るさを一括して強弱を調整します。  
         ライトを追加していないと機能しません。
 
-        | MultiLight+ | MultiLight ±0 | MultiLight+ |
+        | MultiLight+ | MultiLight ±0 | MultiLight- |
         | :- | :- | :- |
         | [![6_1_MultiLight_1](images/6_1_MultiLight_1.png)](images/6_1_MultiLight_1.png) | [![6_1_MultiLight_0](images/6_1_MultiLight_0.png)](images/6_1_MultiLight_0.png) | [![6_1_MultiLight_2](images/6_1_MultiLight_2.png)](images/6_1_MultiLight_2.png) |
 
@@ -39,28 +39,28 @@ ray-mmd用のコントローラー(`ray_controller.pmx`)は大きく分けて、
     * ### SSAO+ / SSAO-
         SSAOの濃さを調整します。
 
-        | SSAO+ | SSAO ±0 | SSAO+ |
+        | SSAO+ | SSAO ±0 | SSAO- |
         | :- | :- | :- |
         | [![6_1_SSAO_1](images/6_1_SSAO_1.png)](images/6_1_SSAO_1.png) | [![6_1_SSAO_0](images/6_1_SSAO_0.png)](images/6_1_SSAO_0.png) | [![6_1_SSAO_2](images/6_1_SSAO_2.png)](images/6_1_SSAO_2.png) |
 
     * ### SSAORadius+ / SSAORadius-
         SSAOの半径の増減を調整します。
 
-        | SSAORadius+ | SSAORadius ±0 | SSAORadius+ |
+        | SSAORadius+ | SSAORadius ±0 | SSAORadius- |
         | :- | :- | :- |
         | [![6_1_SSAORadius_1](images/6_1_SSAORadius_1.png)](images/6_1_SSAORadius_1.png) | [![6_1_SSAO_0](images/6_1_SSAO_0.png)](images/6_1_SSAO_0.png) | [![6_1_SSAORadius_2](images/6_1_SSAORadius_2.png)](images/6_1_SSAORadius_2.png) |
 
     * ### SSDO+ / SSDO-
         SSDOの濃さを調整します。
 
-        | SSDO+ | SSDO ±0 | SSDO+ |
+        | SSDO+ | SSDO ±0 | SSDO- |
         | :- | :- | :- |
         | [![6_1_SSDO_1](images/6_1_SSDO_1.png)](images/6_1_SSDO_1.png) | [![6_1_SSAO_0](images/6_1_SSAO_0.png)](images/6_1_SSAO_0.png) | [![6_1_SSDO_2](images/6_1_SSDO_2.png)](images/6_1_SSDO_2.png) |
 
     * ### SSSS+ / SSSS-
         サブサーフェス効果の強弱を調整します。
 
-        | SSSS+ | SSSS ±0 | SSSS+ |
+        | SSSS+ | SSSS ±0 | SSSS- |
         | :- | :- | :- |
         | [![6_1_SSSS_1](images/6_1_SSSS_1.png)](images/6_1_SSSS_1.png) | [![6_1_SSSS_0](images/6_1_SSSS_0.png)](images/6_1_SSSS_0.png) | [![6_1_SSSS_2](images/6_1_SSSS_2.png)](images/6_1_SSSS_2.png) |
 
