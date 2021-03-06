@@ -25,10 +25,9 @@
 * ## ライセンス
     本ドキュメントは下記ライセンスで提供されます。
 
-
     [License (MIT)](https://opensource.org/licenses/mit-license.php)  
 
-	Copyright (C) 2018 GAJ.
+    Copyright (C) 2018 GAJ.
 
     Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:  
 
@@ -40,7 +39,7 @@
 
     [ライセンス (MIT)](https://ja.osdn.net/projects/opensource/wiki/licenses%2FMIT_license)
 
-	Copyright (C) 2018 GAJ.
+    Copyright (C) 2018 GAJ.
 
     以下に定める条件に従い、本ソフトウェアおよび関連文書のファイル（以下「ソフトウェア」）の複製を取得するすべての人に対し、ソフトウェアを無制限に扱うことを無償で許可します。これには、ソフトウェアの複製を使用、複写、変更、結合、掲載、頒布、サブライセンス、および/または販売する権利、およびソフトウェアを提供する相手に同じことを許可する権利も無制限に含まれます。
 
