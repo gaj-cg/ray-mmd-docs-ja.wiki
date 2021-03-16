@@ -20,6 +20,8 @@ ray-mmdを導入すると、MMEの「エフェクト割当」にray-mmdで使用
 
 ## ライトで追加されるタブ
 
+### ShadowMapタブ
+
 ライトのfxで影付きの物を選択すると、シャドウマップ用のタブが追加されていきます。  
 タブ名がShadowMapやPSSM1～4と同じ場合がありますが、タブの説明表記が異なるので見分けはつくと思います。
 
@@ -38,3 +40,20 @@ ray-mmdを導入すると、MMEの「エフェクト割当」にray-mmdで使用
 
 *1: PSSM1～4に割り当てられるfxファイルはLighting\DirectionalLightにあるもので、標準のものとは異なる。  
 *2: LEDライトはRectangleLightのバリエーションなので、タブ説明表記はRectangleLightになる。
+
+### VolumetricMap タブ
+
+ライト用のフォグfxを「FogMap」タブに割り当てると「VolumetricMap」タブが追加されます。
+
+| ライト | タブ名      | タブ説明表記                     |
+| :--------------- | :---------- | :------------------------------- |
+| DirectionalLight | ― | ― |
+| DiskLight        | VolumetricMap | Volumetric fog Rendering for DiskLight |
+| LED              | ― | ― |
+| PointLight       | VolumetricMap | Volumetric fog Rendering for PointLight |
+| PointLightIES    | VolumetricMap | Volumetric fog Rendering for PointLightIES |
+| RectangleLight   | ― | ― |
+| SphereLight      | VolumetricMap | Volumetric fog Rendering for SphereLight |
+| SpotLight        | VolumetricMap | Volumetric fog Rendering for SpotLight |
+| SpotLightIES     | VolumetricMap | Volumetric fog Rendering for SpotLightIES |
+| TubeLight        | ― | ― |
