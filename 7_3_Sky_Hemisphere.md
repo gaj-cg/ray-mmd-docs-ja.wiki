@@ -41,6 +41,15 @@
   | TopH+<br>TopS+<br>TopV+<br>TopV- | トップのH(色相)S(彩度)V(明度)の調整 |
   | TopExponent+<br>TopExponent-     | トップからミッドへの色のグラデーション幅を調整 |
 
+* サンプル画像
+  | デフォルト設定 | Topのみ赤色で表示 |
+  | :----------- | :--- |
+  | ![7_2_default_v152](images/7_2_default_v152.png) | ![7_2_Top_v152](images/7_2_Top_v152.png) |
+
+  | デフォルト設定<br>Top:赤 Medium:緑 Bottom:青 | TopExponent+ | TopExponent- |
+  | :----------- | :----------- | :----------- |
+  | ![7_2_ExponentDef_v152](images/7_2_ExponentDef_v152.png) | ![7_2_TopExponent_P_v152](images/7_2_TopExponent_P_v152.png) | ![7_2_TopExponent_M_v152](images/7_2_TopExponent_M_v152.png) |
+
 #### 表情操作パネル 右上
 
   ミッドの色調整
@@ -48,6 +57,11 @@
   | 名称         | 機能 |
   | :----------- | :--- |
   | MediumH+<br>MediumS+<br>MediumV+<br>MediumV-| ミッドのH(色相)S(彩度)V(明度)の調整 |
+
+* サンプル画像
+  | デフォルト設定 | Mediumのみ緑色で表示 |
+  | :----------- | :--- |
+  | ![7_2_default_v152](images/7_2_default_v152.png) | ![7_2_Medium_v152](images/7_2_Medium_v152.png) |
 
 #### 表情操作パネル 左下
 
@@ -57,6 +71,15 @@
   | :----------- | :--- |
   | BottomH+<br>BottomS+<br>BottomV+<br>BottomV- | ボトムのH(色相)S(彩度)V(明度)の調整 |
   | BottomExponent+<br>BottomExponent-           | ボトムからミッドへの色のグラデーション幅を調整 |
+
+* サンプル画像
+  | デフォルト設定 | Bottomのみ青色で表示 |
+  | :----------- | :--- |
+  | ![7_2_default_v152](images/7_2_default_v152.png) | ![7_2_Bottom_v152](images/7_2_Bottom_v152.png) |
+
+  | デフォルト設定<br>Top:赤 Medium:緑 Bottom:青 | BottomExponent+ | BottomExponent- |
+  | :----------- | :----------- | :----------- |
+  | ![7_2_ExponentDef_v152](images/7_2_ExponentDef_v152.png) | ![7_2_BottomExponent_P_v152](images/7_2_BottomExponent_P_v152.png) | ![7_2_BottomExponent_M_v152](images/7_2_BottomExponent_M_v152.png) |
 
 #### 表情操作パネル 右下
 
@@ -68,6 +91,8 @@
   | EnvSpecLight+<br>EnvSpecLight-         | スペキュラに対して影響を及ぼす光の強さ |
   | EnvSSSLight+<br>EnvSSSLight-           | サブサーフェスに対して影響を及ぼす光の強さ |
   | EnvRotateX<br>EnvRotateY<br>EnvRotateZ | スカイボックスの回転。 |
+
+※ 効果は [7_2_Helipad_GoldenHour](/7_2_Helipad_GoldenHour.md) の同名モーフを参照のこと。
 
 ### Sky with box.confの説明
 
