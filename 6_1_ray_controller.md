@@ -291,4 +291,4 @@ R,G,B加算
 
 -----
 
-<small> Model : Hatsune Miku V4X Model by Digitrevx / トレーニングステージ by 名無し / ロビーステージ by NOB / 初音ミクzeze式 ver1.420140906 , おまけステージモデル by zeze </small>
+<small> Model : Hatsune Miku V4X Model by Digitrevx / トレーニングステージ by 名無し / ロビーステージ by NOB / 初音ミクzeze式 ver1.420140906 , おまけステージモデル by zeze / チアガールっぽいポーズ by Siva</small>
