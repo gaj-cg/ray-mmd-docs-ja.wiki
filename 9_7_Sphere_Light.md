@@ -4,12 +4,18 @@
 
 Sphere Lightは、ポイントライトのように全方向を照らす球体のライトです。ポイントライトと違いライト自体の大きさがあります。  
 
+割り当てるfxファイルによって下記の効果が利用可能です。
+
+| ライト           | 影<br>あり | 影<br>なし | スペキュラ<br>あり | スペキュラ<br>なし | GIF | LED | IBL | フォグ |
+| :------------------- | :- | :- | :- | :- | :- | :- | :- | :- |
+| SphereLight           | ✔ | ✔ | ✔ | ✔ | ― | ― | ✔ | ✔ |
+
 * サンプル画像
 
-    | Default | Default IBLを改変したもの |
-    | :- | :- |
-    | [![9_7_SphereLight_v152](images/9_7_SphereLight_v152.png)](images/9_7_SphereLight_v152.png) | [![9_7_SphereLight_IBL_v152](images/9_7_SphereLight_IBL_v152.png)](images/9_7_SphereLight_IBL_v152.png) |
-    |  | ray-mmd付属のツールで変換したファイルを使用したもの。<br>壁に画像を投影することも可能。 |
+    | Default | Default IBL | Default IBLを改変したもの |
+    | :- | :- | :- |
+    | [![9_7_SphereLight_v152](images/9_7_SphereLight_v152.png)](images/9_7_SphereLight_v152.png) | [![9_7_SphereLight_IBL_0_v152](images/9_7_SphereLight_IBL_0_v152.png)](images/9_7_SphereLight_IBL_0_v152.png) | [![9_7_SphereLight_IBL_v152](images/9_7_SphereLight_IBL_v152.png)](images/9_7_SphereLight_IBL_v152.png) |
+    |  | 一つの光源で床や壁に違う色で照らす事ができる。<br>応用としてはプラネタリウム、ディスコライト、ライトプローブといったところか。 | ray-mmd付属のツールで変換したファイルを使用したもの。<br>壁に画像を投影することも可能。 |
 
 ### Sphere Light ファイル一覧
 
