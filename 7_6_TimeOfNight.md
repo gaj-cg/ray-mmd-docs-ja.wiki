@@ -91,6 +91,8 @@
   | EnvSpecLight+<br>EnvSpecLight- | スペキュラに対して影響を及ぼす光の強さ     |
   | EnvSSSLight+<br>EnvSSSLight-   | サブサーフェスに対して影響を及ぼす光の強さ |
 
+※ 効果は [7_2_Helipad_GoldenHour](7_2_Helipad_GoldenHour#表情操作パネル-右上) の同名モーフを参照のこと。
+
 #### 表情操作パネル 左下
 
   フォグ関連の設定（フォグ用のfxを割り当てていないと効果はありません）  

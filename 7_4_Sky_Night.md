@@ -69,9 +69,11 @@
   | EnvSSSLight+<br>EnvSSSLight-           | サブサーフェスに対して影響を及ぼす光の強さ |
   | EnvRotateX<br>EnvRotateY<br>EnvRotateZ | スカイボックスの回転。 |
 
+※ 効果は [7_2_Helipad_GoldenHour](7_2_Helipad_GoldenHour#表情操作パネル-右上) の同名モーフを参照のこと。
+
 ### Sky with box.confの説明
 
-  Sky Hemisphere.confと同じ内容なので、そちらを参照してください。
+[Sky Hemisphere.conf](7_3_Sky_Hemisphere#sky-with-boxconfの説明)と同じ内容なので、そちらを参照してください。
 
 -----
 

@@ -16,10 +16,19 @@
 [[7_6_TimeOfNight]]  
 [[8_1_マテリアル]]  
 [[8_2_マテリアル_パラメータ]]  
-9. ライト  
-10. フォグ  
-11. Main  
+[[9_1_ライト]]  
+[[9_2_Directional_Light]]  
+[[9_3_Disk_Light]]  
+[[9_4_Point_Light]]  
+[[9_5_Point_Light_IES]]  
+[[9_6_Rectangle_Light]]  
+[[9_7_Sphere_Light]]  
+[[9_8_Spot_Light]]
+[[9_9_Spot_Light_IES]]  
+[[9_10_Tube_Light]]
+[[10_1_フォグ]]  
+[[11_1_main]]  
 [[12_1_シャドウ]]  
 [[13_1_アウトライン]]  
-14. エクステンション  
+[[14_1_エクステンション]]  
 [[15_1_Tools]]  

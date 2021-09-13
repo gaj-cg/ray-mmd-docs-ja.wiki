@@ -103,7 +103,7 @@
   | :- | :- |
   | [![7_4_SunRadius_0](images/7_4_SunRadius_0.png)](images/7_4_SunRadius_0.png) | [![7_4_RayleighColorS_1](images/7_4_RayleighColorS_1.png)](images/7_4_RayleighColorS_1.png) |
 
-* **RayleighHeight+ / RayleighHeight-**
+* **RayleighHeight+ / RayleighHeight-**  
   レイリー散乱が起こる大気の高さ<br>デフォルトは8kn、最大24km、最小0.00001km(=1cm)
 
   | RayleighHeight+ | RayleighHeight ±0 | RayleighHeight- |
@@ -119,6 +119,8 @@
   | EnvDiffLight+<br>EnvDiffLight- | アルベドに対して影響を及ぼす光の強さ |
   | EnvSpecLight+<br>EnvSpecLight- | スペキュラに対して影響を及ぼす光の強さ |
   | EnvSSSLight+<br>EnvSSSLight-   | サブサーフェスに対して影響を及ぼす光の強さ |
+
+※ 効果は [7_2_Helipad_GoldenHour](7_2_Helipad_GoldenHour#表情操作パネル-右上) の同名モーフを参照のこと。
 
 #### 表情操作パネル 左下
 
@@ -191,7 +193,7 @@
 コントローラーで調整するパラメータの多くはこのファイルで設定されています。  
 
 * 関連資料  
-    [A Practical Analytic Model for Daylight (PDF)](https://www.cs.utah.edu/~shirley/papers/sunsky/sunsky.pdf)
+    [A Practical Analytic Model for Daylight (PDF)](https://www2.cs.duke.edu/courses/cps124/spring08/assign/07_papers/p91-preetham.pdf)
 
 R = default value,G = min value for silder bar,B = max value for silder bar
 
