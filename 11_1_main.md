@@ -85,3 +85,12 @@ MATCAPを有効にするには`MATCAP_MAP_FROM`に`1`以上を設定します。
 | NORMAL_SUB_MAP_FILE       | サブノーマルマップを直接指定する場合のファイルパス
 | normalSubMapScale         | サブノーマルマップの倍率
 | normalSubMapLoopNum       | サブノーマルマップの繰り返し回数
+
+* サンプル画像
+  | MATCAP無し | MATCAP（左上の画像）有り |
+  | :----------- | :--- |
+  | [![11_MATCAP_0](images/11_MATCAP_0.png)](images/11_MATCAP_0.png) | [![11_MATCAP_1](images/11_MATCAP_1.png)](images/11_MATCAP_1.png) |
+
+  | MATCAP + Normal Map（左下） | MaterialにもNormal Mapを追加<br>スペキュラの乗りが違う |
+  | :----------- | :--- |
+  | [![11_MATCAP_2](images/11_MATCAP_2.png)](images/11_MATCAP_2.png) | [![11_MATCAP_3](images/11_MATCAP_3.png)](images/11_MATCAP_3.png) |
