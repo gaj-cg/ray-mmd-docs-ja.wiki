@@ -19,7 +19,7 @@
    7-2. [Helipad GoldenHour](7_2_Helipad_GoldenHour)  
    7-3. [Sky Hemisphere](7_3_Sky_Hemisphere)  
    7-4. [Sky Night](7_4_Sky_Night)  
-   7-5. [Time of day](7_5_TimeOfDay)
+   7-5. [Time of day](7_5_TimeOfDay)  
    7-6. [Time of night](7_6_TimeOfNight)
 8. マテリアル  
    8-1. [マテリアル](8_1_マテリアル)  
@@ -29,7 +29,7 @@
    9-2. [Directional Light](9_2_Directional_Light)  
    9-3. [Disk Light](9_3_Disk_Light)  
    9-4. [Point Light](9_4_Point_Light)  
-   9-5. [Point Light IES](9_5_Point_Light_IES)
+   9-5. [Point Light IES](9_5_Point_Light_IES)  
    9-6. [Rectangle Light](9_6_Rectangle_Light)  
    9-7. [Sphere Light](9_7_Sphere_Light)  
    9-8. [Spot Light](9_8_Spot_Light)  
